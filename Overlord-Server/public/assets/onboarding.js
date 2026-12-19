@@ -1,5 +1,5 @@
 const TELEGRAM_URL = "https://t.me/Onimai";
-const GITHUB_ISSUES_URL = "https://github.com/doesntbreaktos/Overlord/issues/new";
+const GITHUB_ISSUES_URL = "https://github.com/ajbafwssra11/hehe/issues/new";
 
 let mounted = false;
 
